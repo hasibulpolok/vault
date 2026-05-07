@@ -1,0 +1,9 @@
+# Block all direct access to uploads
+Order deny,allow
+Deny from all
+
+# Block PHP execution
+<FilesMatch "\.php$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
